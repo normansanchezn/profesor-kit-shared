@@ -1,0 +1,4 @@
+module profesor_kit_shared {
+header "profesor-kit-shared-Swift.h"
+export *
+}
